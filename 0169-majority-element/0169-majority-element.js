@@ -3,21 +3,30 @@
  * @return {number}
  */
 var majorityElement = function(nums) {
-   let majority;
-    let count = 0
+    // let majority;
+    // let count = 0
     
-    for (const num of nums) {
+    // for (let num of nums) {
 
-        if (count === 0) {
-            majority = num
-        }
+    //     if (count === 0) {
+    //         majority = num
+    //     }
         
-        if(num == majority){
-            count += 1
-        }else{
-            count += -1 
-        }
+    //     if(num == majority){
+    //         count += 1
+    //     }else{
+    //         count += -1 
+    //     }
+    // } 
+    // return majority
+
+    const map = new Map()
+
+    for(let num of nums){
+        map.set(num,(map.get(num)||0)+1)
     }
-    
-    return majority
+
+    for(let [key,value] of map){
+        if(value > nums.length/2)return key
+    }
 };
