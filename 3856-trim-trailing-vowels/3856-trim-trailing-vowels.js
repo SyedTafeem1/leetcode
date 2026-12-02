@@ -10,5 +10,5 @@ var trimTrailingVowels = function(s) {
         i--;
     }
     
-    return s.substring(0, i + 1)
+    return s.slice(0, i + 1)
 };
