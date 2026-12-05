@@ -4,16 +4,18 @@
  * @return {number}
  */
 var findPermutationDifference = function(s, t) {
-    let map = new Map();
+    let arr = new Array(26);
     let ans = 0;
 
-    for(let i = 0; i < t.length; i++){
-        map.set(t[i],i)
+    for (let i = 0; i < t.length; i++) {
+        let index = t.charCodeAt(i) - 97;
+        arr[index] = i;
     }
 
-    for(let i = 0; i <s.length; i++){
-        let diff = Math.abs(i - map.get(s[i]))
-        ans += diff
+    for (let i = 0; i < s.length; i++) {
+        let index = s.charCodeAt(i) - 97;
+        let diff = Math.abs(i - arr[index]);
+        ans += diff;
     }
 
     return ans;
