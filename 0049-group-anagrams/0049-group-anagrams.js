@@ -15,6 +15,5 @@ var groupAnagrams = function(strs) {
         map.get(key).push(word)
         
     }
-
-    return [...map.values()]
+    return [...map.values()];
 };
