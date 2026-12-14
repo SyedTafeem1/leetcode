@@ -21,8 +21,6 @@ var minSubArrayLen = function(target, nums) {
 
     }
 
-    if(min == Infinity)return 0;
-
-    return min;
+    return min == Infinity ? 0 : min;
 
 };
