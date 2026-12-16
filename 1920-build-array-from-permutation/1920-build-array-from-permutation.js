@@ -3,7 +3,7 @@
  * @return {number[]}
  */
 var buildArray = function(nums) {
-    const ans = new Array(nums.length).fill(undefined);
+    const ans = new Array(nums.length);
 
     for(let i = 0; i < ans.length; i++){
         ans[i] = nums[nums[i]]
