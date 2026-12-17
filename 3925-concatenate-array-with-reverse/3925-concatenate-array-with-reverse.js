@@ -3,12 +3,11 @@
  * @return {number[]}
  */
 var concatWithReverse = function(nums) {
-    const result = new Array(2*nums.length);
-    for(let i = 0; i < nums.length; i++){
-        result[i] = nums[i]
-        result[nums.length+i] = nums[nums.length-i-1]
 
+    let length = nums.length-1;
+    for(let i = length; i >= 0; i--){
+        nums.push(nums[i])
     }
 
-    return result;
+    return nums;
 };
