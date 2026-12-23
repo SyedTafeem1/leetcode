@@ -4,13 +4,10 @@
  */
 var transformArray = function(nums) {
     let x = 0;
-    let y = 0;
 
     for(let i = 0; i < nums.length; i++){
         if(nums[i] % 2 === 0){
             x++
-        }else{
-            y++
         }
     }
 
@@ -20,7 +17,6 @@ var transformArray = function(nums) {
             x--
         }else{
             nums[i] = 1
-            y--
         }
     }
 
