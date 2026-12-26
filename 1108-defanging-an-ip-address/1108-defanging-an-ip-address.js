@@ -7,7 +7,7 @@ var defangIPaddr = function(address) {
 
     for(let char of address){
         if(char == "."){
-            result = result + "[" + char + "]"
+            result += "[.]"
         }else{
             result += char
         }
